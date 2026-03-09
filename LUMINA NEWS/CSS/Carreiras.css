@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+
+body {
+    background: linear-gradient(135deg, #3A0CA3, #4361EE);
+    color: #1E1E2F;
+}
+
+
+.header {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.logo {
+    height: 120px;
+}
+
+.header h2 {
+    color: white;
+    font-weight: 600;
+}
+
+
+.Menu {
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.Menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 18px 40px;
+}
+
+.Menu a {
+    text-decoration: none;
+    color: #3A0CA3;
+    font-weight: 600;
+    position: relative;
+    transition: 0.3s;
+}
+
+
+.Menu a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    bottom: -6px;
+    left: 0;
+    background: #F72585;
+    transition: 0.3s;
+}
+
+.Menu a:hover {
+    color: #F72585;
+}
+
+.Menu a:hover::after {
+    width: 100%;
+}
+
+Main h1 {
+    text-align: center;
+    width: 100%;
+    margin: 40px 0;
+    color: white;
+    font-size: 36px;
+}
+
+/* --- ESTRUTURA DOS CARDS DE CARREIRA --- */
+.Cards {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background: white;
+    border-radius: 8px;
+    padding: 40px;
+    margin: 30px auto;
+    width: 85%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    border-bottom: 1px solid #ddd;
+}
+
+/* Classe de inversão (Zigue-zague) */
+.Cards.reverse {
+    flex-direction: row-reverse;
+}
+
+.texto-sobre {
+    flex: 1;
+}
+
+.texto-sobre h2 {
+    color: #3A0CA3; /* Roxo principal */
+    margin-bottom: 15px;
+    font-size: 26px;
+}
+
+.texto-sobre p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #444;
+    text-align: justify;
+}
+
+/* Estilo das Imagens */
+.img-destaque {
+    width: 450px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 4px; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.footer {
+    background-color: #2c1b3a;
+    color: white;
+    padding: 40px 0 0 0;
+    margin-top: 50px;
+}
+
+.footer-container {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-section {
+    width: 30%;
+    min-width: 250px;
+    margin-bottom: 20px;
+}
+
+.footer-section h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    border-bottom: 2px solid #b196b5;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.footer-section p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: #b196b5;
+}
+
+.footer-bottom {
+    text-align: center;
+    background-color: #1a1023;
+    padding: 15px 0;
+    margin-top: 20px;
+    font-size: 14px;
+}
